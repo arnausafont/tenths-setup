@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "3f2e8ab1",
+ "version": "11967919",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -1314,6 +1314,13 @@
       "main_jet": 165
      }
     }
+   },
+   {
+    "name": "Vendrell",
+    "altitude_m": 25,
+    "lat": 41.2,
+    "lon": 1.53,
+    "example": null
    }
   ],
   "problems": []

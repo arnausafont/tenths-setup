@@ -5,7 +5,7 @@
  * in use, completely or not at all, and only takes over when the page asks for it, or once
  * the app was closed. Saved setups are not here but in localStorage: this never touches them.
  */
-const VERSION = "3f2e8ab1";
+const VERSION = "11967919";
 const FILES = {
   "assets/barlow-semi-condensed-latin-400-normal-DlzeKIMS.woff2": "sha256-0Dp6X2t0U0yAaZKJ1PZJX9sJp1lndKTt55Ep0vi7Z7E=",
   "assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2": "sha256-DXUTeV6vj9q380AUSEG9LZ+sfZMDwDqmtSWiyQjps3E=",
@@ -17,7 +17,7 @@ const FILES = {
   "assets/barlow-semi-condensed-latin-ext-700-normal-BhgEo64M.woff2": "sha256-EJtzx3LMeYQipoefMslq1kbLZfXCEZM8sF9gxPwqtUA=",
   "assets/setup-BBzr_DGa.js": "sha256-3b1nIXhzhHyCYfOU3vR7eBf7WYaT/5oD0TCpDF/rIGI=",
   "assets/setup-xoFOdTP8.css": "sha256-KXDWpOhHA0MeGUeWubQJOlLLUFmKFM5h05KK7Uzw03Y=",
-  "config.json": "sha256-Xcp63IBr/fsg4+tzNw28EW6/5BpvUG6yDJNOwMh7Kj8=",
+  "config.json": "sha256-HYGLTZ1+O2st1EwDhzdb68hgZxWdEcozDVOR0CdJT78=",
   "icons/apple-180.png": "sha256-E+PetJCTREEGNDhF3EfOB3vh5wRw2QCit5ro+Dtd+zo=",
   "icons/tenths-192.png": "sha256-bpRogApZYIlkI7kpQzva16sYx6JiuRIJ89/xrO7p9Rw=",
   "icons/tenths-512.png": "sha256-Om9zUpJGv2ISDY8yJjVwRwQWHm8OswCI+bYfhmdOlwk=",
