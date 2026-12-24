@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "7fedd00f",
+ "version": "a4a8d0f5",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -32,7 +32,8 @@
       "step": 1,
       "more_is": "",
       "more_means": "wider front track",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "front_torsion_bar": {
       "key": "front_torsion_bar",
@@ -72,7 +73,8 @@
       "step": null,
       "more_is": "",
       "more_means": "stiffer front",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "camber": {
       "key": "camber",
@@ -86,7 +88,20 @@
       "step": 1,
       "more_is": "",
       "more_means": "wheels lean out at the top",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": {
+       "shows": "camber",
+       "moves": "The front wheels lean, seen from the front. Below 0 the tops lean in, towards the kart; above 0 they lean out",
+       "towards": "More negative camber",
+       "pros": [
+        "More grip in the middle of the corner",
+        "The outside front tyre, which carries the load, stays flat on the track"
+       ],
+       "cons": [
+        "The inside edge of the front tyres gets hotter and wears sooner",
+        "On the straights less of the tyre touches the track"
+       ]
+      }
      },
      "caster": {
       "key": "caster",
@@ -100,7 +115,20 @@
       "step": 1,
       "more_is": "",
       "more_means": "lifts the inside rear wheel sooner",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": {
+       "shows": "caster",
+       "moves": "The axis that the wheel steers around leans further back at the top. As you steer, the inside front wheel pushes down and lifts the inside rear one. At 0 it still leans back a little, as the chassis is built that way",
+       "towards": "More caster",
+       "pros": [
+        "Sharper turn-in, and more front grip up to the middle of the corner",
+        "The inside rear wheel lifts sooner, so the kart turns more freely"
+       ],
+       "cons": [
+        "Heavier steering",
+        "Less rear grip: less stable under braking, and less traction at the exit"
+       ]
+      }
      },
      "toe": {
       "key": "toe",
@@ -114,7 +142,20 @@
       "step": 1,
       "more_is": "",
       "more_means": "more toe-out",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": {
+       "shows": "toe",
+       "moves": "The front wheels turn a little, seen from above. Above 0 their front edges point out (toe-out); below 0 they point in (toe-in)",
+       "towards": "More toe-out",
+       "pros": [
+        "Quicker first response when you turn the wheel",
+        "Less understeer on entry"
+       ],
+       "cons": [
+        "Less stable under braking, and nervous on the straights",
+        "The tyres drag: they heat up, wear, and cost top speed"
+       ]
+      }
      },
      "rear_axle": {
       "key": "rear_axle",
@@ -217,7 +258,8 @@
       "step": null,
       "more_is": "",
       "more_means": "harder axle",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "rear_height": {
       "key": "rear_height",
@@ -247,7 +289,8 @@
       "step": null,
       "more_is": "",
       "more_means": "chassis higher above the track",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "rear_width": {
       "key": "rear_width",
@@ -261,7 +304,8 @@
       "step": 5,
       "more_is": "",
       "more_means": "wider rear track",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "rear_hubs": {
       "key": "rear_hubs",
@@ -301,7 +345,8 @@
       "step": null,
       "more_is": "",
       "more_means": "holds more of the axle",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      }
     },
     "effects": [
@@ -798,7 +843,8 @@
       "step": 1,
       "more_is": "",
       "more_means": "",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      },
      "rear_teeth": {
       "key": "rear_teeth",
@@ -812,7 +858,8 @@
       "step": 1,
       "more_is": "",
       "more_means": "",
-      "acts_at": ""
+      "acts_at": "",
+      "picture": null
      }
     },
     "carburettor": "Dell'Orto VHSH 30",
@@ -905,7 +952,8 @@
       "step": null,
       "more_is": "richer",
       "more_means": "",
-      "acts_at": "3/4 to full throttle"
+      "acts_at": "3/4 to full throttle",
+      "picture": null
      },
      "idle_jet": {
       "key": "idle_jet",
@@ -945,7 +993,8 @@
       "step": null,
       "more_is": "richer",
       "more_means": "",
-      "acts_at": "idle to 1/4 throttle"
+      "acts_at": "idle to 1/4 throttle",
+      "picture": null
      },
      "idle_emulsion": {
       "key": "idle_emulsion",
@@ -1015,7 +1064,8 @@
       "step": null,
       "more_is": "richer",
       "more_means": "",
-      "acts_at": "idle to 1/4 throttle"
+      "acts_at": "idle to 1/4 throttle",
+      "picture": null
      },
      "slide": {
       "key": "slide",
@@ -1045,7 +1095,8 @@
       "step": null,
       "more_is": "leaner",
       "more_means": "",
-      "acts_at": "1/8 to 1/2 throttle"
+      "acts_at": "1/8 to 1/2 throttle",
+      "picture": null
      },
      "atomizer": {
       "key": "atomizer",
@@ -1135,7 +1186,8 @@
       "step": null,
       "more_is": "",
       "more_means": "",
-      "acts_at": "1/4 to 3/4 throttle"
+      "acts_at": "1/4 to 3/4 throttle",
+      "picture": null
      },
      "needle": {
       "key": "needle",
@@ -1190,7 +1242,8 @@
       "step": null,
       "more_is": "",
       "more_means": "",
-      "acts_at": "1/4 to 3/4 throttle"
+      "acts_at": "1/4 to 3/4 throttle",
+      "picture": null
      },
      "clip": {
       "key": "clip",
@@ -1204,7 +1257,8 @@
       "step": 0.5,
       "more_is": "richer",
       "more_means": "",
-      "acts_at": "1/4 to 3/4 throttle"
+      "acts_at": "1/4 to 3/4 throttle",
+      "picture": null
      },
      "air_screw": {
       "key": "air_screw",
@@ -1218,7 +1272,8 @@
       "step": 0.25,
       "more_is": "leaner",
       "more_means": "",
-      "acts_at": "idle to 1/4 throttle"
+      "acts_at": "idle to 1/4 throttle",
+      "picture": null
      }
     },
     "jetting": {
@@ -1321,6 +1376,24 @@
    "Low": "Baja",
    "Standard": "Estándar",
    "High": "Alta",
+   "The front wheels lean, seen from the front. Below 0 the tops lean in, towards the kart; above 0 they lean out": "Las ruedas delanteras se inclinan, vistas de frente. Por debajo de 0 se cierran por arriba, hacia el kart; por encima de 0 se abren",
+   "More negative camber": "Más caída negativa",
+   "More grip in the middle of the corner": "Más agarre en mitad de la curva",
+   "The outside front tyre, which carries the load, stays flat on the track": "El neumático delantero exterior, que lleva la carga, se mantiene plano sobre la pista",
+   "The inside edge of the front tyres gets hotter and wears sooner": "El borde interior de los neumáticos delanteros se calienta más y se gasta antes",
+   "On the straights less of the tyre touches the track": "En las rectas toca la pista menos neumático",
+   "The axis that the wheel steers around leans further back at the top. As you steer, the inside front wheel pushes down and lifts the inside rear one. At 0 it still leans back a little, as the chassis is built that way": "El eje sobre el que gira la rueda al mover el volante se inclina más hacia atrás por arriba. Al girar, la rueda delantera interior empuja hacia abajo y levanta la trasera interior. A 0 sigue un poco inclinado, porque el chasis está hecho así",
+   "More caster": "Más avance",
+   "Sharper turn-in, and more front grip up to the middle of the corner": "Entrada más viva y más agarre delante hasta la mitad de la curva",
+   "The inside rear wheel lifts sooner, so the kart turns more freely": "La rueda trasera interior se levanta antes, así que el kart gira con más facilidad",
+   "Heavier steering": "Dirección más dura",
+   "Less rear grip: less stable under braking, and less traction at the exit": "Menos agarre detrás: menos estable en la frenada y menos tracción en la salida",
+   "The front wheels turn a little, seen from above. Above 0 their front edges point out (toe-out); below 0 they point in (toe-in)": "Las ruedas delanteras giran un poco, vistas desde arriba. Por encima de 0 apuntan hacia fuera por delante (toe abierto); por debajo de 0, hacia dentro (toe cerrado)",
+   "More toe-out": "Más toe abierto",
+   "Quicker first response when you turn the wheel": "Primera respuesta más rápida al girar el volante",
+   "Less understeer on entry": "Menos subviraje en la entrada",
+   "Less stable under braking, and nervous on the straights": "Menos estable en la frenada y nervioso en las rectas",
+   "The tyres drag: they heat up, wear, and cost top speed": "Los neumáticos arrastran: se calientan, se gastan y quitan velocidad punta",
    "A wider front lifts the inside rear wheel more: the front bites and the rear gets looser on entry": "Una delantera más ancha levanta más la rueda trasera interior: la delantera muerde y la trasera queda más suelta en la entrada",
    "A stiffer frame gives more side grip": "Un chasis más rígido da más agarre lateral",
    "With a lot of grip a stiff frame binds; the guide loosens or removes the bar": "Con mucho agarre, un chasis rígido se clava; la guía afloja o quita la barra",
