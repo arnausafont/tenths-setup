@@ -1,0 +1,36 @@
+{
+ "name": "Tenths Setup & Jetting",
+ "short_name": "Tenths Setup",
+ "description": "Kart setup and jetting for today's air",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#181b20",
+ "theme_color": "#22262c",
+ "icons": [
+  {
+   "src": "icons/tenths-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/tenths-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/tenths-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/tenths-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

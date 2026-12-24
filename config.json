@@ -1,0 +1,1397 @@
+{
+ "app": "Tenths Setup",
+ "version": "830d27f1",
+ "setup": {
+  "chassis": {
+   "crg_kt2": {
+    "name": "CRG KT2",
+    "sources": {
+     "crg_manual": {
+      "title": "CRG racing user manual",
+      "url": "https://kartcrg.com/wp-content/uploads/2022/04/ManUsoRACING.pdf"
+     },
+     "crg_catalogue": {
+      "title": "CRG catalogue 01/2023",
+      "url": "https://kartcrg.com/wp-content/uploads/2023/01/Catalog0123.pdf"
+     },
+     "crg_guide": {
+      "title": "CRG chassis setup guide, SSC Racing 2005",
+      "url": "https://forums.kartpulse.com/uploads/short-url/mbu3QF3ycRiF4WSa33XcVM0NfzP.pdf"
+     }
+    },
+    "parameters": {
+     "front_spacers": {
+      "key": "front_spacers",
+      "label": "Front inner spacers",
+      "default": 2,
+      "unit": "rings per side",
+      "ordered": true,
+      "choices": [],
+      "min": 0,
+      "max": 6,
+      "step": 1,
+      "more_is": "",
+      "more_means": "wider front track",
+      "acts_at": ""
+     },
+     "front_torsion_bar": {
+      "key": "front_torsion_bar",
+      "label": "Front torsion bar",
+      "default": "none",
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": "none",
+        "label": "None",
+        "details": {}
+       },
+       {
+        "value": "nylon",
+        "label": "Nylon 30 mm",
+        "details": {}
+       },
+       {
+        "value": "light",
+        "label": "Light steel 30x1",
+        "details": {}
+       },
+       {
+        "value": "steel_flat",
+        "label": "Steel 30 mm, flat",
+        "details": {}
+       },
+       {
+        "value": "steel_vertical",
+        "label": "Steel 30 mm, vertical",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "stiffer front",
+      "acts_at": ""
+     },
+     "camber": {
+      "key": "camber",
+      "label": "Camber",
+      "default": -2,
+      "unit": "mm per side",
+      "ordered": true,
+      "choices": [],
+      "min": -4,
+      "max": 2,
+      "step": 0.5,
+      "more_is": "",
+      "more_means": "wheels lean out at the top",
+      "acts_at": ""
+     },
+     "caster": {
+      "key": "caster",
+      "label": "Caster",
+      "default": 1,
+      "unit": "lines",
+      "ordered": true,
+      "choices": [],
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "more_is": "",
+      "more_means": "lifts the inside rear wheel sooner",
+      "acts_at": ""
+     },
+     "toe": {
+      "key": "toe",
+      "label": "Toe",
+      "default": 2,
+      "unit": "mm in total",
+      "ordered": true,
+      "choices": [],
+      "min": -2,
+      "max": 6,
+      "step": 0.5,
+      "more_is": "",
+      "more_means": "more toe-out",
+      "acts_at": ""
+     },
+     "rear_axle": {
+      "key": "rear_axle",
+      "label": "Rear axle",
+      "default": "M20",
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": "S20",
+        "label": "S20",
+        "details": {
+         "hb": "60-70",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "S25",
+        "label": "S25",
+        "details": {
+         "hb": "90",
+         "wall_mm": 2.5
+        }
+       },
+       {
+        "value": "T3",
+        "label": "T3",
+        "details": {
+         "hb": "90-100",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "T6",
+        "label": "T6",
+        "details": {
+         "hb": "110",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "T1",
+        "label": "T1",
+        "details": {
+         "hb": "120",
+         "wall_mm": 2.5
+        }
+       },
+       {
+        "value": "T4",
+        "label": "T4",
+        "details": {
+         "hb": "130",
+         "wall_mm": 2.5
+        }
+       },
+       {
+        "value": "T7",
+        "label": "T7",
+        "details": {
+         "hb": "140",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "M20",
+        "label": "M20 (standard)",
+        "details": {
+         "hb": "160-170",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "M25",
+        "label": "M25",
+        "details": {
+         "hb": "160-170",
+         "wall_mm": 2.5
+        }
+       },
+       {
+        "value": "T2",
+        "label": "T2",
+        "details": {
+         "hb": "200",
+         "wall_mm": 2.0
+        }
+       },
+       {
+        "value": "T5",
+        "label": "T5",
+        "details": {
+         "hb": "230-250",
+         "wall_mm": 2.0
+        }
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "harder axle",
+      "acts_at": ""
+     },
+     "rear_height": {
+      "key": "rear_height",
+      "label": "Rear chassis height",
+      "default": "standard",
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": "low",
+        "label": "Low",
+        "details": {}
+       },
+       {
+        "value": "standard",
+        "label": "Standard",
+        "details": {}
+       },
+       {
+        "value": "high",
+        "label": "High",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "chassis higher above the track",
+      "acts_at": ""
+     },
+     "rear_torsion_bar": {
+      "key": "rear_torsion_bar",
+      "label": "Rear torsion bar",
+      "default": "none",
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": "none",
+        "label": "None",
+        "details": {}
+       },
+       {
+        "value": "flat",
+        "label": "Steel, flat",
+        "details": {}
+       },
+       {
+        "value": "vertical",
+        "label": "Steel, vertical",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "stiffer rear",
+      "acts_at": ""
+     },
+     "rear_width": {
+      "key": "rear_width",
+      "label": "Rear track width",
+      "default": 1395,
+      "unit": "mm",
+      "ordered": true,
+      "choices": [],
+      "min": 1350,
+      "max": 1400,
+      "step": 5,
+      "more_is": "",
+      "more_means": "wider rear track",
+      "acts_at": ""
+     },
+     "rear_hubs": {
+      "key": "rear_hubs",
+      "label": "Rear hub length",
+      "default": 95,
+      "unit": "mm",
+      "ordered": true,
+      "choices": [
+       {
+        "value": 85,
+        "label": "85",
+        "details": {}
+       },
+       {
+        "value": 95,
+        "label": "95",
+        "details": {}
+       },
+       {
+        "value": 105,
+        "label": "105",
+        "details": {}
+       },
+       {
+        "value": 115,
+        "label": "115",
+        "details": {}
+       },
+       {
+        "value": 120,
+        "label": "120",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "holds more of the axle",
+      "acts_at": ""
+     }
+    },
+    "effects": [
+     {
+      "change": "front_spacers",
+      "per": 1,
+      "amounts": {
+       "turn_in": 2,
+       "mid_grip": 1,
+       "braking_stability": -1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "A wider front lifts the inside rear wheel more: the front bites and the rear gets looser on entry"
+     },
+     {
+      "change": "front_torsion_bar",
+      "per": 1,
+      "amounts": {
+       "turn_in": 1,
+       "mid_grip": 1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "A stiffer frame gives more side grip"
+     },
+     {
+      "change": "front_torsion_bar",
+      "per": 1,
+      "amounts": {
+       "mid_grip": -2
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "With a lot of grip a stiff frame binds; the guide loosens or removes the bar"
+     },
+     {
+      "change": "camber",
+      "per": -1,
+      "amounts": {
+       "mid_grip": 1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "Keeps the outside front tyre flat in the middle of the corner"
+     },
+     {
+      "change": "caster",
+      "per": 1,
+      "amounts": {
+       "turn_in": 2,
+       "mid_grip": 1,
+       "exit_traction": -1,
+       "braking_stability": -1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "Lifts the inside rear wheel sooner: more front grip, less rear grip"
+     },
+     {
+      "change": "toe",
+      "per": 1,
+      "amounts": {
+       "turn_in": 1,
+       "braking_stability": -1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "Toe-out sharpens the first response; too much makes the kart nervous on the straights"
+     },
+     {
+      "change": "rear_axle",
+      "per": 1,
+      "amounts": {
+       "turn_in": -1,
+       "exit_traction": 2,
+       "braking_stability": 1,
+       "rear_stiffness": 2
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "The inside rear wheel comes back to the ground sooner, so the rear grips more"
+     },
+     {
+      "change": "rear_axle",
+      "per": 1,
+      "amounts": {
+       "exit_traction": -3
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "Too much rear grip: the kart binds or hops, and a softer axle frees it"
+     },
+     {
+      "change": "rear_height",
+      "per": 1,
+      "amounts": {
+       "turn_in": -1,
+       "exit_traction": 2,
+       "braking_stability": 1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "More weight moves to the outside tyres, so the rear grips more"
+     },
+     {
+      "change": "rear_height",
+      "per": 1,
+      "amounts": {
+       "exit_traction": -3
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "On a very sticky track a high rear hops; the guide lowers it"
+     },
+     {
+      "change": "rear_torsion_bar",
+      "per": 1,
+      "amounts": {
+       "turn_in": -1,
+       "exit_traction": 1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "The rear lifts the inside wheel less and for a shorter time"
+     },
+     {
+      "change": "rear_torsion_bar",
+      "per": 1,
+      "amounts": {
+       "rear_stiffness": 2
+      },
+      "grip": [],
+      "source": "estimate",
+      "why": "It connects both sides of the frame at the rear"
+     },
+     {
+      "change": "rear_torsion_bar",
+      "per": 1,
+      "amounts": {
+       "exit_traction": -2
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "With a lot of grip the rear binds; the guide loosens or removes the bar"
+     },
+     {
+      "change": "rear_width",
+      "per": -5,
+      "amounts": {
+       "exit_traction": 1,
+       "braking_stability": -1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "Narrower gives more grip and less stability"
+     },
+     {
+      "change": "rear_width",
+      "per": -5,
+      "amounts": {
+       "exit_traction": -2
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "A narrow rear hops when there is a lot of grip; the guide goes back to full width"
+     },
+     {
+      "change": "rear_hubs",
+      "per": 1,
+      "amounts": {
+       "turn_in": -1,
+       "exit_traction": 2,
+       "braking_stability": 1
+      },
+      "grip": [],
+      "source": "crg_guide",
+      "why": "Longer hubs keep the inside rear wheel on the ground longer"
+     },
+     {
+      "change": "rear_hubs",
+      "per": 1,
+      "amounts": {
+       "rear_stiffness": 1
+      },
+      "grip": [],
+      "source": "estimate",
+      "why": "They leave less of the axle free to bend"
+     },
+     {
+      "change": "rear_hubs",
+      "per": 1,
+      "amounts": {
+       "exit_traction": -3
+      },
+      "grip": [
+       "high",
+       "rubbered"
+      ],
+      "source": "crg_guide",
+      "why": "With a lot of grip the rear hops; short hubs are the guide's first remedy"
+     }
+    ],
+    "symptoms": [
+     {
+      "name": "Understeer on entry",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "front_spacers",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "caster",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Raise the rear tyres by 0.05 to 0.07 bar",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Move weight, or the seat, forward",
+        "note": ""
+       },
+       {
+        "change": "toe",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_axle",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Oversteer on entry",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "front_spacers",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Lower the rear tyres by 0.05 to 0.07 bar",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Move weight, or the seat, back",
+        "note": ""
+       },
+       {
+        "change": "caster",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "toe",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_axle",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_hubs",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_height",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Understeer on exit",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "rear_hubs",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_axle",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Mount ballast at the rear lower",
+        "note": ""
+       },
+       {
+        "change": "rear_height",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Oversteer on exit",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "rear_width",
+        "by": -5,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_hubs",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_axle",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Mount ballast at the rear higher",
+        "note": ""
+       },
+       {
+        "change": "rear_height",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Rear hops in corners",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "rear_hubs",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_width",
+        "by": 5,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_axle",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Remove the seat struts",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Raise the rear tyres by 0.05 to 0.07 bar",
+        "note": ""
+       },
+       {
+        "change": "rear_height",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Low grip, slides on all four wheels",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "front_torsion_bar",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_torsion_bar",
+        "by": 1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Lower the hot tyre pressures by 0.07 bar",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Too much grip, does not slide enough",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "front_torsion_bar",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "rear_torsion_bar",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Raise the hot tyre pressures by 0.07 bar",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "name": "Nervous on the straights",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "toe",
+        "by": -1,
+        "tip": "",
+        "note": ""
+       },
+       {
+        "change": "front_spacers",
+        "by": 1,
+        "tip": "",
+        "note": "Only if the front track is much too narrow"
+       }
+      ]
+     },
+     {
+      "name": "Different in left and right corners",
+      "source": "crg_guide",
+      "remedies": [
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Check that both sides of the kart have the same settings and tyre pressures",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Weigh the four corners",
+        "note": ""
+       },
+       {
+        "change": "",
+        "by": 0,
+        "tip": "Check the frame for a bend or twist",
+        "note": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "engines": {
+   "tm_kz_r2": {
+    "name": "TM KZ R2",
+    "sources": {
+     "dellorto": {
+      "title": "Dell'Orto VHSH 30 handbook",
+      "url": "https://www.dellorto.it/wp-content/uploads/2020/12/Manuale_VHSH_ITALIANO.pdf"
+     },
+     "iame": {
+      "title": "IAME shifter manual, VHSH 30 main jet table",
+      "url": "https://cdn.shopify.com/s/files/1/0042/0102/files/shifter.x30shiftertageng.pdf"
+     }
+    },
+    "gearing": {
+     "front_teeth": {
+      "key": "front_teeth",
+      "label": "Front sprocket",
+      "default": 18,
+      "unit": "teeth",
+      "ordered": true,
+      "choices": [],
+      "min": 15,
+      "max": 21,
+      "step": 1,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": ""
+     },
+     "rear_teeth": {
+      "key": "rear_teeth",
+      "label": "Rear sprocket",
+      "default": 25,
+      "unit": "teeth",
+      "ordered": true,
+      "choices": [],
+      "min": 20,
+      "max": 30,
+      "step": 1,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": ""
+     }
+    },
+    "carburettor": "Dell'Orto VHSH 30",
+    "parameters": {
+     "main_jet": {
+      "key": "main_jet",
+      "label": "Main jet",
+      "default": 165,
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": 145,
+        "label": "145",
+        "details": {}
+       },
+       {
+        "value": 148,
+        "label": "148",
+        "details": {}
+       },
+       {
+        "value": 150,
+        "label": "150",
+        "details": {}
+       },
+       {
+        "value": 152,
+        "label": "152",
+        "details": {}
+       },
+       {
+        "value": 155,
+        "label": "155",
+        "details": {}
+       },
+       {
+        "value": 158,
+        "label": "158",
+        "details": {}
+       },
+       {
+        "value": 160,
+        "label": "160",
+        "details": {}
+       },
+       {
+        "value": 162,
+        "label": "162",
+        "details": {}
+       },
+       {
+        "value": 165,
+        "label": "165",
+        "details": {}
+       },
+       {
+        "value": 168,
+        "label": "168",
+        "details": {}
+       },
+       {
+        "value": 170,
+        "label": "170",
+        "details": {}
+       },
+       {
+        "value": 172,
+        "label": "172",
+        "details": {}
+       },
+       {
+        "value": 175,
+        "label": "175",
+        "details": {}
+       },
+       {
+        "value": 178,
+        "label": "178",
+        "details": {}
+       },
+       {
+        "value": 180,
+        "label": "180",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "richer",
+      "more_means": "",
+      "acts_at": "3/4 to full throttle"
+     },
+     "idle_jet": {
+      "key": "idle_jet",
+      "label": "Idle jet",
+      "default": 60,
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": 55,
+        "label": "55",
+        "details": {}
+       },
+       {
+        "value": 58,
+        "label": "58",
+        "details": {}
+       },
+       {
+        "value": 60,
+        "label": "60",
+        "details": {}
+       },
+       {
+        "value": 62,
+        "label": "62",
+        "details": {}
+       },
+       {
+        "value": 65,
+        "label": "65",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "richer",
+      "more_means": "",
+      "acts_at": "idle to 1/4 throttle"
+     },
+     "idle_emulsion": {
+      "key": "idle_emulsion",
+      "label": "Idle emulsion jet (B)",
+      "default": 45,
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": 35,
+        "label": "35",
+        "details": {}
+       },
+       {
+        "value": 38,
+        "label": "38",
+        "details": {}
+       },
+       {
+        "value": 40,
+        "label": "40",
+        "details": {}
+       },
+       {
+        "value": 42,
+        "label": "42",
+        "details": {}
+       },
+       {
+        "value": 45,
+        "label": "45",
+        "details": {}
+       },
+       {
+        "value": 48,
+        "label": "48",
+        "details": {}
+       },
+       {
+        "value": 50,
+        "label": "50",
+        "details": {}
+       },
+       {
+        "value": 52,
+        "label": "52",
+        "details": {}
+       },
+       {
+        "value": 55,
+        "label": "55",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "richer",
+      "more_means": "",
+      "acts_at": "idle to 1/4 throttle"
+     },
+     "slide": {
+      "key": "slide",
+      "label": "Slide",
+      "default": 50,
+      "unit": "",
+      "ordered": true,
+      "choices": [
+       {
+        "value": 50,
+        "label": "50",
+        "details": {}
+       },
+       {
+        "value": 55,
+        "label": "55",
+        "details": {}
+       },
+       {
+        "value": 60,
+        "label": "60",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "leaner",
+      "more_means": "",
+      "acts_at": "1/8 to 1/2 throttle"
+     },
+     "atomizer": {
+      "key": "atomizer",
+      "label": "Emulsion tube",
+      "default": "DP268",
+      "unit": "",
+      "ordered": false,
+      "choices": [
+       {
+        "value": "DP262",
+        "label": "DP262",
+        "details": {}
+       },
+       {
+        "value": "DP264",
+        "label": "DP264",
+        "details": {}
+       },
+       {
+        "value": "DP266",
+        "label": "DP266",
+        "details": {}
+       },
+       {
+        "value": "DP268",
+        "label": "DP268",
+        "details": {}
+       },
+       {
+        "value": "DQ268",
+        "label": "DQ268",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": "1/4 to 3/4 throttle"
+     },
+     "nozzle": {
+      "key": "nozzle",
+      "label": "Nozzle (chimney)",
+      "default": "7 mm",
+      "unit": "",
+      "ordered": false,
+      "choices": [
+       {
+        "value": "7 mm",
+        "label": "7 mm",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": ""
+     },
+     "needle": {
+      "key": "needle",
+      "label": "Needle",
+      "default": "K28",
+      "unit": "",
+      "ordered": false,
+      "choices": [
+       {
+        "value": "K21",
+        "label": "K21",
+        "details": {}
+       },
+       {
+        "value": "K22",
+        "label": "K22",
+        "details": {}
+       },
+       {
+        "value": "K23",
+        "label": "K23",
+        "details": {}
+       },
+       {
+        "value": "K27",
+        "label": "K27",
+        "details": {}
+       },
+       {
+        "value": "K28",
+        "label": "K28",
+        "details": {}
+       },
+       {
+        "value": "K98",
+        "label": "K98",
+        "details": {}
+       }
+      ],
+      "min": null,
+      "max": null,
+      "step": null,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": "1/4 to 3/4 throttle"
+     },
+     "clip": {
+      "key": "clip",
+      "label": "Needle clip",
+      "default": 2,
+      "unit": "notch from the top",
+      "ordered": true,
+      "choices": [],
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "more_is": "richer",
+      "more_means": "",
+      "acts_at": "1/4 to 3/4 throttle"
+     },
+     "air_screw": {
+      "key": "air_screw",
+      "label": "Air screw",
+      "default": 2,
+      "unit": "turns out",
+      "ordered": true,
+      "choices": [],
+      "min": 0.5,
+      "max": 4,
+      "step": 0.25,
+      "more_is": "leaner",
+      "more_means": "",
+      "acts_at": "idle to 1/4 throttle"
+     }
+    },
+    "jetting": {
+     "density_exponent": 0.58,
+     "round_down_within": 0.5,
+     "warn_beyond_density": 0.1,
+     "hints": [
+      {
+       "air": "denser",
+       "text": "Idle and pick-up get leaner too: close the air screw a little, and check it before the main jet",
+       "source": "dellorto"
+      },
+      {
+       "air": "thinner",
+       "text": "Idle and pick-up get richer too: open the air screw a little, and check it before the main jet",
+       "source": "dellorto"
+      }
+     ]
+    }
+   }
+  },
+  "tracks": [
+   {
+    "name": "Osona",
+    "altitude_m": 500,
+    "lat": 41.95,
+    "lon": 2.28,
+    "example": {
+     "weather": {
+      "air_c": 18,
+      "humidity": 55,
+      "pressure_hpa": 1018,
+      "track_c": 24
+     },
+     "values": {
+      "front_teeth": 18,
+      "rear_teeth": 25,
+      "main_jet": 165
+     }
+    }
+   }
+  ],
+  "problems": []
+ },
+ "translations": {
+  "es": {
+   "Front sprocket": "Piñón",
+   "Rear sprocket": "Corona",
+   "teeth": "dientes",
+   "Main jet": "Chiclé de alta",
+   "Idle jet": "Chiclé de baja",
+   "Idle emulsion jet (B)": "Emulsor de baja (B)",
+   "Slide": "Campana",
+   "Emulsion tube": "Emulsor",
+   "Nozzle (chimney)": "Difusor (chimenea)",
+   "Needle": "Aguja",
+   "Needle clip": "Clip de la aguja",
+   "Air screw": "Tornillo de aire",
+   "notch from the top": "muesca desde arriba",
+   "turns out": "vueltas abierto",
+   "3/4 to full throttle": "de 3/4 a fondo",
+   "idle to 1/4 throttle": "de ralentí a 1/4 de gas",
+   "1/8 to 1/2 throttle": "de 1/8 a 1/2 gas",
+   "1/4 to 3/4 throttle": "de 1/4 a 3/4 de gas",
+   "Idle and pick-up get leaner too: close the air screw a little, and check it before the main jet": "La baja y la recuperación también se empobrecen: cierra un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
+   "Idle and pick-up get richer too: open the air screw a little, and check it before the main jet": "La baja y la recuperación también se enriquecen: abre un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
+   "Dell'Orto VHSH 30 handbook": "Manual Dell'Orto VHSH 30",
+   "IAME shifter manual, VHSH 30 main jet table": "Manual IAME de marchas, tabla de chiclés de alta VHSH 30",
+   "CRG racing user manual": "Manual de usuario CRG racing",
+   "CRG catalogue 01/2023": "Catálogo CRG 01/2023",
+   "CRG chassis setup guide, SSC Racing 2005": "Guía de puesta a punto de chasis CRG, SSC Racing 2005",
+   "Front inner spacers": "Separadores delanteros interiores",
+   "Front torsion bar": "Barra de torsión delantera",
+   "Camber": "Caída",
+   "Caster": "Avance",
+   "Toe": "Paralelo",
+   "Rear axle": "Eje trasero",
+   "Rear chassis height": "Altura trasera del chasis",
+   "Rear torsion bar": "Barra de torsión trasera",
+   "Rear track width": "Vía trasera",
+   "Rear hub length": "Longitud de los bujes traseros",
+   "rings per side": "anillos por lado",
+   "mm per side": "mm por lado",
+   "lines": "rayas",
+   "mm in total": "mm en total",
+   "mm": "mm",
+   "wider front track": "vía delantera más ancha",
+   "stiffer front": "delantera más rígida",
+   "wheels lean out at the top": "ruedas abiertas por arriba",
+   "lifts the inside rear wheel sooner": "levanta antes la rueda trasera interior",
+   "more toe-out": "más abierto",
+   "harder axle": "eje más duro",
+   "chassis higher above the track": "chasis más alto sobre la pista",
+   "stiffer rear": "trasera más rígida",
+   "wider rear track": "vía trasera más ancha",
+   "holds more of the axle": "sujeta más eje",
+   "None": "Sin barra",
+   "Nylon 30 mm": "Nailon 30 mm",
+   "Light steel 30x1": "Acero ligero 30x1",
+   "Steel 30 mm, flat": "Acero 30 mm, plana",
+   "Steel 30 mm, vertical": "Acero 30 mm, vertical",
+   "Steel, flat": "Acero, plana",
+   "Steel, vertical": "Acero, vertical",
+   "M20 (standard)": "M20 (estándar)",
+   "Low": "Baja",
+   "Standard": "Estándar",
+   "High": "Alta",
+   "A wider front lifts the inside rear wheel more: the front bites and the rear gets looser on entry": "Una delantera más ancha levanta más la rueda trasera interior: la delantera muerde y la trasera queda más suelta en la entrada",
+   "A stiffer frame gives more side grip": "Un chasis más rígido da más agarre lateral",
+   "With a lot of grip a stiff frame binds; the guide loosens or removes the bar": "Con mucho agarre, un chasis rígido se clava; la guía afloja o quita la barra",
+   "Keeps the outside front tyre flat in the middle of the corner": "Mantiene plano el neumático delantero exterior en mitad de la curva",
+   "Lifts the inside rear wheel sooner: more front grip, less rear grip": "Levanta antes la rueda trasera interior: más agarre delante, menos detrás",
+   "Toe-out sharpens the first response; too much makes the kart nervous on the straights": "Abrir el paralelo aviva la primera respuesta; demasiado pone nervioso el kart en las rectas",
+   "The inside rear wheel comes back to the ground sooner, so the rear grips more": "La rueda trasera interior vuelve antes al suelo, así que la trasera agarra más",
+   "Too much rear grip: the kart binds or hops, and a softer axle frees it": "Demasiado agarre trasero: el kart se clava o rebota, y un eje más blando lo libera",
+   "More weight moves to the outside tyres, so the rear grips more": "Pasa más peso a los neumáticos exteriores, así que la trasera agarra más",
+   "On a very sticky track a high rear hops; the guide lowers it": "Con mucho agarre, una trasera alta rebota; la guía la baja",
+   "The rear lifts the inside wheel less and for a shorter time": "La trasera levanta menos la rueda interior, y durante menos tiempo",
+   "It connects both sides of the frame at the rear": "Une los dos lados del chasis por detrás",
+   "With a lot of grip the rear binds; the guide loosens or removes the bar": "Con mucho agarre, la trasera se clava; la guía afloja o quita la barra",
+   "Narrower gives more grip and less stability": "Más estrecha da más agarre y menos estabilidad",
+   "A narrow rear hops when there is a lot of grip; the guide goes back to full width": "Una trasera estrecha rebota cuando hay mucho agarre; la guía vuelve a la anchura máxima",
+   "Longer hubs keep the inside rear wheel on the ground longer": "Unos bujes más largos mantienen más tiempo la rueda trasera interior en el suelo",
+   "They leave less of the axle free to bend": "Dejan menos eje libre para flexar",
+   "With a lot of grip the rear hops; short hubs are the guide's first remedy": "Con mucho agarre, la trasera rebota; los bujes cortos son el primer remedio de la guía",
+   "Understeer on entry": "Subviraje en la entrada",
+   "Oversteer on entry": "Sobreviraje en la entrada",
+   "Understeer on exit": "Subviraje en la salida",
+   "Oversteer on exit": "Sobreviraje en la salida",
+   "Rear hops in corners": "La trasera rebota en las curvas",
+   "Low grip, slides on all four wheels": "Poco agarre, desliza de las cuatro ruedas",
+   "Too much grip, does not slide enough": "Demasiado agarre, no desliza lo suficiente",
+   "Nervous on the straights": "Nervioso en las rectas",
+   "Different in left and right corners": "Distinto en curvas de izquierdas y de derechas",
+   "Raise the rear tyres by 0.05 to 0.07 bar": "Sube los neumáticos traseros entre 0.05 y 0.07 bar",
+   "Lower the rear tyres by 0.05 to 0.07 bar": "Baja los neumáticos traseros entre 0.05 y 0.07 bar",
+   "Move weight, or the seat, forward": "Mueve peso, o el asiento, hacia delante",
+   "Move weight, or the seat, back": "Mueve peso, o el asiento, hacia atrás",
+   "Mount ballast at the rear lower": "Monta más bajo el lastre trasero",
+   "Mount ballast at the rear higher": "Monta más alto el lastre trasero",
+   "Remove the seat struts": "Quita los refuerzos del asiento",
+   "Lower the hot tyre pressures by 0.07 bar": "Baja 0.07 bar las presiones en caliente",
+   "Raise the hot tyre pressures by 0.07 bar": "Sube 0.07 bar las presiones en caliente",
+   "Only if the front track is much too narrow": "Solo si la vía delantera es demasiado estrecha",
+   "Check that both sides of the kart have the same settings and tyre pressures": "Comprueba que los dos lados del kart tengan los mismos reglajes y presiones",
+   "Weigh the four corners": "Pesa el kart en las cuatro ruedas",
+   "Check the frame for a bend or twist": "Comprueba que el chasis no esté doblado ni torcido"
+  }
+ }
+}
