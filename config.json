@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "830d27f1",
+ "version": "7fedd00f",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -83,7 +83,7 @@
       "choices": [],
       "min": -4,
       "max": 2,
-      "step": 0.5,
+      "step": 1,
       "more_is": "",
       "more_means": "wheels lean out at the top",
       "acts_at": ""
@@ -111,7 +111,7 @@
       "choices": [],
       "min": -2,
       "max": 6,
-      "step": 0.5,
+      "step": 1,
       "more_is": "",
       "more_means": "more toe-out",
       "acts_at": ""
@@ -249,36 +249,6 @@
       "more_means": "chassis higher above the track",
       "acts_at": ""
      },
-     "rear_torsion_bar": {
-      "key": "rear_torsion_bar",
-      "label": "Rear torsion bar",
-      "default": "none",
-      "unit": "",
-      "ordered": true,
-      "choices": [
-       {
-        "value": "none",
-        "label": "None",
-        "details": {}
-       },
-       {
-        "value": "flat",
-        "label": "Steel, flat",
-        "details": {}
-       },
-       {
-        "value": "vertical",
-        "label": "Steel, vertical",
-        "details": {}
-       }
-      ],
-      "min": null,
-      "max": null,
-      "step": null,
-      "more_is": "",
-      "more_means": "stiffer rear",
-      "acts_at": ""
-     },
      "rear_width": {
       "key": "rear_width",
       "label": "Rear track width",
@@ -301,8 +271,8 @@
       "ordered": true,
       "choices": [
        {
-        "value": 85,
-        "label": "85",
+        "value": 90,
+        "label": "90",
         "details": {}
        },
        {
@@ -316,13 +286,13 @@
         "details": {}
        },
        {
-        "value": 115,
-        "label": "115",
+        "value": 110,
+        "label": "110",
         "details": {}
        },
        {
-        "value": 120,
-        "label": "120",
+        "value": 115,
+        "label": "115",
         "details": {}
        }
       ],
@@ -457,40 +427,6 @@
       "why": "On a very sticky track a high rear hops; the guide lowers it"
      },
      {
-      "change": "rear_torsion_bar",
-      "per": 1,
-      "amounts": {
-       "turn_in": -1,
-       "exit_traction": 1
-      },
-      "grip": [],
-      "source": "crg_guide",
-      "why": "The rear lifts the inside wheel less and for a shorter time"
-     },
-     {
-      "change": "rear_torsion_bar",
-      "per": 1,
-      "amounts": {
-       "rear_stiffness": 2
-      },
-      "grip": [],
-      "source": "estimate",
-      "why": "It connects both sides of the frame at the rear"
-     },
-     {
-      "change": "rear_torsion_bar",
-      "per": 1,
-      "amounts": {
-       "exit_traction": -2
-      },
-      "grip": [
-       "high",
-       "rubbered"
-      ],
-      "source": "crg_guide",
-      "why": "With a lot of grip the rear binds; the guide loosens or removes the bar"
-     },
-     {
       "change": "rear_width",
       "per": -5,
       "amounts": {
@@ -516,7 +452,7 @@
      },
      {
       "change": "rear_hubs",
-      "per": 1,
+      "per": 10,
       "amounts": {
        "turn_in": -1,
        "exit_traction": 2,
@@ -528,7 +464,7 @@
      },
      {
       "change": "rear_hubs",
-      "per": 1,
+      "per": 10,
       "amounts": {
        "rear_stiffness": 1
       },
@@ -538,7 +474,7 @@
      },
      {
       "change": "rear_hubs",
-      "per": 1,
+      "per": 10,
       "amounts": {
        "exit_traction": -3
       },
@@ -766,12 +702,6 @@
         "note": ""
        },
        {
-        "change": "rear_torsion_bar",
-        "by": 1,
-        "tip": "",
-        "note": ""
-       },
-       {
         "change": "",
         "by": 0,
         "tip": "Lower the hot tyre pressures by 0.07 bar",
@@ -785,12 +715,6 @@
       "remedies": [
        {
         "change": "front_torsion_bar",
-        "by": -1,
-        "tip": "",
-        "note": ""
-       },
-       {
-        "change": "rear_torsion_bar",
         "by": -1,
         "tip": "",
         "note": ""
@@ -1061,6 +985,11 @@
         "details": {}
        },
        {
+        "value": 49,
+        "label": "49",
+        "details": {}
+       },
+       {
         "value": 50,
         "label": "50",
         "details": {}
@@ -1073,6 +1002,11 @@
        {
         "value": 55,
         "label": "55",
+        "details": {}
+       },
+       {
+        "value": 100,
+        "label": "100",
         "details": {}
        }
       ],
@@ -1116,10 +1050,65 @@
      "atomizer": {
       "key": "atomizer",
       "label": "Emulsion tube",
-      "default": "DP268",
+      "default": "DQ268",
       "unit": "",
       "ordered": false,
       "choices": [
+       {
+        "value": "DQ262",
+        "label": "DQ262",
+        "details": {}
+       },
+       {
+        "value": "DQ263",
+        "label": "DQ263",
+        "details": {}
+       },
+       {
+        "value": "DQ264",
+        "label": "DQ264",
+        "details": {}
+       },
+       {
+        "value": "DQ265",
+        "label": "DQ265",
+        "details": {}
+       },
+       {
+        "value": "DQ266",
+        "label": "DQ266",
+        "details": {}
+       },
+       {
+        "value": "DQ267",
+        "label": "DQ267",
+        "details": {}
+       },
+       {
+        "value": "DQ268",
+        "label": "DQ268",
+        "details": {}
+       },
+       {
+        "value": "DQ269",
+        "label": "DQ269",
+        "details": {}
+       },
+       {
+        "value": "DQ270",
+        "label": "DQ270",
+        "details": {}
+       },
+       {
+        "value": "DQ271",
+        "label": "DQ271",
+        "details": {}
+       },
+       {
+        "value": "DQ272",
+        "label": "DQ272",
+        "details": {}
+       },
        {
         "value": "DP262",
         "label": "DP262",
@@ -1139,11 +1128,6 @@
         "value": "DP268",
         "label": "DP268",
         "details": {}
-       },
-       {
-        "value": "DQ268",
-        "label": "DQ268",
-        "details": {}
        }
       ],
       "min": null,
@@ -1152,26 +1136,6 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "1/4 to 3/4 throttle"
-     },
-     "nozzle": {
-      "key": "nozzle",
-      "label": "Nozzle (chimney)",
-      "default": "7 mm",
-      "unit": "",
-      "ordered": false,
-      "choices": [
-       {
-        "value": "7 mm",
-        "label": "7 mm",
-        "details": {}
-       }
-      ],
-      "min": null,
-      "max": null,
-      "step": null,
-      "more_is": "",
-      "more_means": "",
-      "acts_at": ""
      },
      "needle": {
       "key": "needle",
@@ -1206,6 +1170,16 @@
         "details": {}
        },
        {
+        "value": "K33",
+        "label": "K33",
+        "details": {}
+       },
+       {
+        "value": "K96",
+        "label": "K96",
+        "details": {}
+       },
+       {
         "value": "K98",
         "label": "K98",
         "details": {}
@@ -1226,8 +1200,8 @@
       "ordered": true,
       "choices": [],
       "min": 1,
-      "max": 5,
-      "step": 1,
+      "max": 3.5,
+      "step": 0.5,
       "more_is": "richer",
       "more_means": "",
       "acts_at": "1/4 to 3/4 throttle"
@@ -1240,7 +1214,7 @@
       "ordered": true,
       "choices": [],
       "min": 0.5,
-      "max": 4,
+      "max": 3,
       "step": 0.25,
       "more_is": "leaner",
       "more_means": "",
@@ -1297,9 +1271,8 @@
    "Main jet": "Chiclé de alta",
    "Idle jet": "Chiclé de baja",
    "Idle emulsion jet (B)": "Emulsor de baja (B)",
-   "Slide": "Campana",
+   "Slide": "Guillotina",
    "Emulsion tube": "Emulsor",
-   "Nozzle (chimney)": "Difusor (chimenea)",
    "Needle": "Aguja",
    "Needle clip": "Clip de la aguja",
    "Air screw": "Tornillo de aire",
@@ -1320,10 +1293,9 @@
    "Front torsion bar": "Barra de torsión delantera",
    "Camber": "Caída",
    "Caster": "Avance",
-   "Toe": "Paralelo",
+   "Toe": "Toe",
    "Rear axle": "Eje trasero",
    "Rear chassis height": "Altura trasera del chasis",
-   "Rear torsion bar": "Barra de torsión trasera",
    "Rear track width": "Vía trasera",
    "Rear hub length": "Longitud de los bujes traseros",
    "rings per side": "anillos por lado",
@@ -1338,7 +1310,6 @@
    "more toe-out": "más abierto",
    "harder axle": "eje más duro",
    "chassis higher above the track": "chasis más alto sobre la pista",
-   "stiffer rear": "trasera más rígida",
    "wider rear track": "vía trasera más ancha",
    "holds more of the axle": "sujeta más eje",
    "None": "Sin barra",
@@ -1346,8 +1317,6 @@
    "Light steel 30x1": "Acero ligero 30x1",
    "Steel 30 mm, flat": "Acero 30 mm, plana",
    "Steel 30 mm, vertical": "Acero 30 mm, vertical",
-   "Steel, flat": "Acero, plana",
-   "Steel, vertical": "Acero, vertical",
    "M20 (standard)": "M20 (estándar)",
    "Low": "Baja",
    "Standard": "Estándar",
@@ -1357,14 +1326,11 @@
    "With a lot of grip a stiff frame binds; the guide loosens or removes the bar": "Con mucho agarre, un chasis rígido se clava; la guía afloja o quita la barra",
    "Keeps the outside front tyre flat in the middle of the corner": "Mantiene plano el neumático delantero exterior en mitad de la curva",
    "Lifts the inside rear wheel sooner: more front grip, less rear grip": "Levanta antes la rueda trasera interior: más agarre delante, menos detrás",
-   "Toe-out sharpens the first response; too much makes the kart nervous on the straights": "Abrir el paralelo aviva la primera respuesta; demasiado pone nervioso el kart en las rectas",
+   "Toe-out sharpens the first response; too much makes the kart nervous on the straights": "Abrir el toe aviva la primera respuesta; demasiado pone nervioso el kart en las rectas",
    "The inside rear wheel comes back to the ground sooner, so the rear grips more": "La rueda trasera interior vuelve antes al suelo, así que la trasera agarra más",
    "Too much rear grip: the kart binds or hops, and a softer axle frees it": "Demasiado agarre trasero: el kart se clava o rebota, y un eje más blando lo libera",
    "More weight moves to the outside tyres, so the rear grips more": "Pasa más peso a los neumáticos exteriores, así que la trasera agarra más",
    "On a very sticky track a high rear hops; the guide lowers it": "Con mucho agarre, una trasera alta rebota; la guía la baja",
-   "The rear lifts the inside wheel less and for a shorter time": "La trasera levanta menos la rueda interior, y durante menos tiempo",
-   "It connects both sides of the frame at the rear": "Une los dos lados del chasis por detrás",
-   "With a lot of grip the rear binds; the guide loosens or removes the bar": "Con mucho agarre, la trasera se clava; la guía afloja o quita la barra",
    "Narrower gives more grip and less stability": "Más estrecha da más agarre y menos estabilidad",
    "A narrow rear hops when there is a lot of grip; the guide goes back to full width": "Una trasera estrecha rebota cuando hay mucho agarre; la guía vuelve a la anchura máxima",
    "Longer hubs keep the inside rear wheel on the ground longer": "Unos bujes más largos mantienen más tiempo la rueda trasera interior en el suelo",

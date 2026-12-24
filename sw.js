@@ -5,7 +5,7 @@
  * in use, completely or not at all, and only takes over when the page asks for it, or once
  * the app was closed. Saved setups are not here but in localStorage: this never touches them.
  */
-const VERSION = "830d27f1";
+const VERSION = "7fedd00f";
 const FILES = {
   "assets/barlow-semi-condensed-latin-400-normal-DlzeKIMS.woff2": "sha256-0Dp6X2t0U0yAaZKJ1PZJX9sJp1lndKTt55Ep0vi7Z7E=",
   "assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2": "sha256-DXUTeV6vj9q380AUSEG9LZ+sfZMDwDqmtSWiyQjps3E=",
@@ -15,15 +15,15 @@ const FILES = {
   "assets/barlow-semi-condensed-latin-ext-500-normal-BXdp1BvY.woff2": "sha256-XgfH1iG7V74TJQ0SyMe6cbhMb3GtIIC8LunT3VM7NXk=",
   "assets/barlow-semi-condensed-latin-ext-600-normal-BkQ9hN72.woff2": "sha256-WljGyYh8cwY5kXbpa96wwsOyk1pD+J4lrE40KwNjGEM=",
   "assets/barlow-semi-condensed-latin-ext-700-normal-BhgEo64M.woff2": "sha256-EJtzx3LMeYQipoefMslq1kbLZfXCEZM8sF9gxPwqtUA=",
-  "assets/setup-CZD64bL9.css": "sha256-YiB3mAN6V9wdCk8y6IfpkP7ibiwo1Euta+wtQpxrsVk=",
-  "assets/setup-Drd-Vd_k.js": "sha256-TdhFoNnUQAoM0Vyx5MJy84VazPf1tmwFd2WxpKzNltY=",
-  "config.json": "sha256-ELBBvc832lvAAl0Q28mq+pefWqGJFR69BcwIn3J8nvM=",
+  "assets/setup-B9NoPpgt.css": "sha256-lZJoRU08LPSgFxxwVnA7P7Lbc1xU6dnKnWlQn5aEhZg=",
+  "assets/setup-BwpeOU8U.js": "sha256-/sdEj1oyhgtmUDzSoWQSqPbdGx8D0hyUuvlozhqZyxI=",
+  "config.json": "sha256-z0CC9qMfxTvg7jqDfa69Q9hIr/UYnqUmHZh602XGjvw=",
   "icons/apple-180.png": "sha256-E+PetJCTREEGNDhF3EfOB3vh5wRw2QCit5ro+Dtd+zo=",
   "icons/tenths-192.png": "sha256-bpRogApZYIlkI7kpQzva16sYx6JiuRIJ89/xrO7p9Rw=",
   "icons/tenths-512.png": "sha256-Om9zUpJGv2ISDY8yJjVwRwQWHm8OswCI+bYfhmdOlwk=",
   "icons/tenths-maskable-192.png": "sha256-kPSqEN0oue/Hp1l2qC0hza6N2aDxEBlxQY4OnGiwAps=",
   "icons/tenths-maskable-512.png": "sha256-fC73W3AW1UtrfgWd/aqNFelhtS+lRKKN14r99ADhrk8=",
-  "./": "sha256-9soYovgeXL6utH3lsgfi9bcX8BZhJyH7bJEPLkdF708=",
+  "./": "sha256-0GrvmUFY3MxTQPbwYgEWjNMr9g8fcm7psfKTRR/S+QA=",
   "licenses.txt": "sha256-fTEQ06tKCTuscW75VG6nytnzkYCDeKhJsLrKuktA29U=",
   "manifest.json": "sha256-ym321dhfjjVj4AcmY+hfCGqNVMAUVUJbv9ze9l0o1Jc=",
   "tenths.svg": "sha256-/Qg/CQrNU56VzlzjddinezGJ1kf6Ej67Ia9pK0w2i10="
