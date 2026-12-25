@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "11967919",
+ "version": "b103fbfd",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -825,6 +825,10 @@
       "title": "Dell'Orto VHSH 30 handbook",
       "url": "https://www.dellorto.it/wp-content/uploads/2020/12/Manuale_VHSH_ITALIANO.pdf"
      },
+     "fia": {
+      "title": "FIA Karting homologation form 041-EZ-02, TM KZ-R2",
+      "url": "https://www.fiakarting.com/sites/default/files/homologated/Hom.Forms%20EN-CA-SE-SI%20(2023-2025)/TM%20Racing/041-EZ-02_TM%20KZ-R2_2022%20+%20SUP.pdf"
+     },
      "iame": {
       "title": "IAME shifter manual, VHSH 30 main jet table",
       "url": "https://cdn.shopify.com/s/files/1/0042/0102/files/shifter.x30shiftertageng.pdf"
@@ -1292,6 +1296,71 @@
        "source": "dellorto"
       }
      ]
+    },
+    "gearbox": {
+     "primary": [
+      18,
+      71
+     ],
+     "gears": [
+      [
+       13,
+       33
+      ],
+      [
+       16,
+       29
+      ],
+      [
+       18,
+       27
+      ],
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       23
+      ],
+      [
+       27,
+       25
+      ]
+     ],
+     "source": "fia",
+     "power_from_rpm": 11000,
+     "redline_rpm": 15800,
+     "shift_rpm": {
+      "key": "shift_rpm",
+      "label": "Shift at",
+      "default": 14500,
+      "unit": "RPM, target",
+      "ordered": true,
+      "choices": [],
+      "min": 12000,
+      "max": 15800,
+      "step": 100,
+      "more_is": "",
+      "more_means": "",
+      "acts_at": "",
+      "picture": null
+     },
+     "wheel_radius_m": {
+      "key": "wheel_radius_m",
+      "label": "Effective wheel radius",
+      "default": 0.135,
+      "unit": "m, estimated",
+      "ordered": true,
+      "choices": [],
+      "min": 0.115,
+      "max": 0.15,
+      "step": 0.001,
+      "more_is": "",
+      "more_means": "more speed at the same RPM",
+      "acts_at": "",
+      "picture": null
+     }
     }
    }
   },
@@ -1330,6 +1399,11 @@
    "Front sprocket": "Piñón",
    "Rear sprocket": "Corona",
    "teeth": "dientes",
+   "Shift at": "Cambiar a",
+   "RPM, target": "RPM, objetivo",
+   "Effective wheel radius": "Radio efectivo de la rueda",
+   "m, estimated": "m, estimado",
+   "more speed at the same RPM": "más velocidad con las mismas RPM",
    "Main jet": "Chiclé de alta",
    "Idle jet": "Chiclé de baja",
    "Idle emulsion jet (B)": "Emulsor de baja (B)",
@@ -1347,6 +1421,7 @@
    "Idle and pick-up get leaner too: close the air screw a little, and check it before the main jet": "La baja y la recuperación también se empobrecen: cierra un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
    "Idle and pick-up get richer too: open the air screw a little, and check it before the main jet": "La baja y la recuperación también se enriquecen: abre un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
    "Dell'Orto VHSH 30 handbook": "Manual Dell'Orto VHSH 30",
+   "FIA Karting homologation form 041-EZ-02, TM KZ-R2": "Ficha de homologación FIA Karting 041-EZ-02, TM KZ-R2",
    "IAME shifter manual, VHSH 30 main jet table": "Manual IAME de marchas, tabla de chiclés de alta VHSH 30",
    "CRG racing user manual": "Manual de usuario CRG racing",
    "CRG catalogue 01/2023": "Catálogo CRG 01/2023",
