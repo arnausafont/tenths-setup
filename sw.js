@@ -5,7 +5,7 @@
  * in use, completely or not at all, and only takes over when the page asks for it, or once
  * the app was closed. Saved setups are not here but in localStorage: this never touches them.
  */
-const VERSION = "38bc9534";
+const VERSION = "eed45a7d";
 const FILES = {
   "assets/barlow-semi-condensed-latin-400-normal-DlzeKIMS.woff2": "sha256-0Dp6X2t0U0yAaZKJ1PZJX9sJp1lndKTt55Ep0vi7Z7E=",
   "assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2": "sha256-DXUTeV6vj9q380AUSEG9LZ+sfZMDwDqmtSWiyQjps3E=",
@@ -15,15 +15,15 @@ const FILES = {
   "assets/barlow-semi-condensed-latin-ext-500-normal-BXdp1BvY.woff2": "sha256-XgfH1iG7V74TJQ0SyMe6cbhMb3GtIIC8LunT3VM7NXk=",
   "assets/barlow-semi-condensed-latin-ext-600-normal-BkQ9hN72.woff2": "sha256-WljGyYh8cwY5kXbpa96wwsOyk1pD+J4lrE40KwNjGEM=",
   "assets/barlow-semi-condensed-latin-ext-700-normal-BhgEo64M.woff2": "sha256-EJtzx3LMeYQipoefMslq1kbLZfXCEZM8sF9gxPwqtUA=",
-  "assets/setup-Cbd-w1WQ.js": "sha256-1fvU5OxeWH1130NBpQNiiCuXZiB9FisFOF4ea8BEs90=",
+  "assets/setup-C9ooUvM-.js": "sha256-4wkdWqKILIqNX58hc4RZUgKH5qhiAkNhqzF/BGHYjfg=",
   "assets/setup-D2ffChWk.css": "sha256-xH3vTMkR+DmcY4DZ+BDVApRSSkyZyGuC21UjNPvl1VI=",
-  "config.json": "sha256-vFk0U5PNNhFb07DqJHZ6TMNkU9i2K7QHr8I6gQPBgBI=",
+  "config.json": "sha256-WqEVwPwxazxiSLVEc2YtMOnNBY3WeFpL67LDJ/gPVDc=",
   "icons/apple-180.png": "sha256-E+PetJCTREEGNDhF3EfOB3vh5wRw2QCit5ro+Dtd+zo=",
   "icons/tenths-192.png": "sha256-bpRogApZYIlkI7kpQzva16sYx6JiuRIJ89/xrO7p9Rw=",
   "icons/tenths-512.png": "sha256-Om9zUpJGv2ISDY8yJjVwRwQWHm8OswCI+bYfhmdOlwk=",
   "icons/tenths-maskable-192.png": "sha256-kPSqEN0oue/Hp1l2qC0hza6N2aDxEBlxQY4OnGiwAps=",
   "icons/tenths-maskable-512.png": "sha256-fC73W3AW1UtrfgWd/aqNFelhtS+lRKKN14r99ADhrk8=",
-  "./": "sha256-wl6y4w20VIE60w1LejnKmEOC7r6XZmlzTdem5AnOstA=",
+  "./": "sha256-IYvEV4M8XnIgT8Ucnetp5GKpbSVGIqBssUyIwV2LS2U=",
   "licenses.txt": "sha256-fTEQ06tKCTuscW75VG6nytnzkYCDeKhJsLrKuktA29U=",
   "manifest.json": "sha256-ym321dhfjjVj4AcmY+hfCGqNVMAUVUJbv9ze9l0o1Jc=",
   "tenths.svg": "sha256-/Qg/CQrNU56VzlzjddinezGJ1kf6Ej67Ia9pK0w2i10="

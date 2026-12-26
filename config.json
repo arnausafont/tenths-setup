@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "38bc9534",
+ "version": "eed45a7d",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -1392,7 +1392,13 @@
     "example": null
    }
   ],
-  "problems": []
+  "problems": [],
+  "weather": {
+   "provider": "met_norway",
+   "address": "https://api.met.no/weatherapi/locationforecast/2.0/compact",
+   "wait_minutes": 180,
+   "keep_hours": 12
+  }
  },
  "translations": {
   "es": {
