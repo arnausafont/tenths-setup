@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "65aabbdc",
+ "version": "e0cd22c9",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -33,7 +33,8 @@
       "more_is": "",
       "more_means": "wider front track",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "front_torsion_bar": {
       "key": "front_torsion_bar",
@@ -74,7 +75,8 @@
       "more_is": "",
       "more_means": "stiffer front",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "camber": {
       "key": "camber",
@@ -101,7 +103,8 @@
         "The inside edge of the front tyres gets hotter and wears sooner",
         "On the straights less of the tyre touches the track"
        ]
-      }
+      },
+      "influence": null
      },
      "caster": {
       "key": "caster",
@@ -128,7 +131,8 @@
         "Heavier steering",
         "Less rear grip: less stable under braking, and less traction at the exit"
        ]
-      }
+      },
+      "influence": null
      },
      "toe": {
       "key": "toe",
@@ -155,7 +159,8 @@
         "Less stable under braking, and nervous on the straights",
         "The tyres drag: they heat up, wear, and cost top speed"
        ]
-      }
+      },
+      "influence": null
      },
      "rear_axle": {
       "key": "rear_axle",
@@ -259,7 +264,8 @@
       "more_is": "",
       "more_means": "harder axle",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "rear_height": {
       "key": "rear_height",
@@ -290,7 +296,8 @@
       "more_is": "",
       "more_means": "chassis higher above the track",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "rear_width": {
       "key": "rear_width",
@@ -305,7 +312,8 @@
       "more_is": "",
       "more_means": "wider rear track",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "rear_hubs": {
       "key": "rear_hubs",
@@ -346,7 +354,8 @@
       "more_is": "",
       "more_means": "holds more of the axle",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      }
     },
     "effects": [
@@ -848,7 +857,8 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "rear_teeth": {
       "key": "rear_teeth",
@@ -863,7 +873,8 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      }
     },
     "carburettor": "Dell'Orto VHSH 30",
@@ -957,7 +968,21 @@
       "more_is": "richer",
       "more_means": "",
       "acts_at": "3/4 to full throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 1,
+       "at": [
+        [
+         50,
+         0
+        ],
+        [
+         100,
+         1
+        ]
+       ],
+       "up_to": null
+      }
      },
      "idle_jet": {
       "key": "idle_jet",
@@ -998,7 +1023,21 @@
       "more_is": "richer",
       "more_means": "",
       "acts_at": "idle to 1/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 1,
+       "at": [
+        [
+         0,
+         1
+        ],
+        [
+         25,
+         0
+        ]
+       ],
+       "up_to": null
+      }
      },
      "idle_emulsion": {
       "key": "idle_emulsion",
@@ -1069,7 +1108,21 @@
       "more_is": "richer",
       "more_means": "",
       "acts_at": "idle to 1/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 1,
+       "at": [
+        [
+         0,
+         1
+        ],
+        [
+         25,
+         0
+        ]
+       ],
+       "up_to": 55
+      }
      },
      "slide": {
       "key": "slide",
@@ -1099,8 +1152,26 @@
       "step": null,
       "more_is": "leaner",
       "more_means": "",
-      "acts_at": "1/8 to 1/2 throttle",
-      "picture": null
+      "acts_at": "idle to 1/2 throttle",
+      "picture": null,
+      "influence": {
+       "points": 0.6,
+       "at": [
+        [
+         0,
+         1
+        ],
+        [
+         25,
+         1
+        ],
+        [
+         50,
+         0
+        ]
+       ],
+       "up_to": null
+      }
      },
      "atomizer": {
       "key": "atomizer",
@@ -1112,77 +1183,122 @@
        {
         "value": "DQ262",
         "label": "DQ262",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 262
+        }
        },
        {
         "value": "DQ263",
         "label": "DQ263",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 263
+        }
        },
        {
         "value": "DQ264",
         "label": "DQ264",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 264
+        }
        },
        {
         "value": "DQ265",
         "label": "DQ265",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 265
+        }
        },
        {
         "value": "DQ266",
         "label": "DQ266",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 266
+        }
        },
        {
         "value": "DQ267",
         "label": "DQ267",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 267
+        }
        },
        {
         "value": "DQ268",
         "label": "DQ268",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 268
+        }
        },
        {
         "value": "DQ269",
         "label": "DQ269",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 269
+        }
        },
        {
         "value": "DQ270",
         "label": "DQ270",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 270
+        }
        },
        {
         "value": "DQ271",
         "label": "DQ271",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 271
+        }
        },
        {
         "value": "DQ272",
         "label": "DQ272",
-        "details": {}
+        "details": {
+         "series": "DQ",
+         "richness": 272
+        }
        },
        {
         "value": "DP262",
         "label": "DP262",
-        "details": {}
+        "details": {
+         "series": "DP",
+         "richness": 262
+        }
        },
        {
         "value": "DP264",
         "label": "DP264",
-        "details": {}
+        "details": {
+         "series": "DP",
+         "richness": 264
+        }
        },
        {
         "value": "DP266",
         "label": "DP266",
-        "details": {}
+        "details": {
+         "series": "DP",
+         "richness": 266
+        }
        },
        {
         "value": "DP268",
         "label": "DP268",
-        "details": {}
+        "details": {
+         "series": "DP",
+         "richness": 268
+        }
        }
       ],
       "min": null,
@@ -1191,7 +1307,29 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "1/4 to 3/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 1.5,
+       "at": [
+        [
+         12.5,
+         0
+        ],
+        [
+         25,
+         1
+        ],
+        [
+         75,
+         1
+        ],
+        [
+         100,
+         0
+        ]
+       ],
+       "up_to": null
+      }
      },
      "needle": {
       "key": "needle",
@@ -1203,27 +1341,37 @@
        {
         "value": "K21",
         "label": "K21",
-        "details": {}
+        "details": {
+         "richness": 38
+        }
        },
        {
         "value": "K22",
         "label": "K22",
-        "details": {}
+        "details": {
+         "richness": 40
+        }
        },
        {
         "value": "K23",
         "label": "K23",
-        "details": {}
+        "details": {
+         "richness": 42
+        }
        },
        {
         "value": "K27",
         "label": "K27",
-        "details": {}
+        "details": {
+         "richness": 44
+        }
        },
        {
         "value": "K28",
         "label": "K28",
-        "details": {}
+        "details": {
+         "richness": 41
+        }
        },
        {
         "value": "K33",
@@ -1247,22 +1395,66 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "1/4 to 3/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 1,
+       "at": [
+        [
+         12.5,
+         0
+        ],
+        [
+         25,
+         1
+        ],
+        [
+         75,
+         1
+        ],
+        [
+         100,
+         0
+        ]
+       ],
+       "up_to": null
+      }
      },
      "clip": {
       "key": "clip",
       "label": "Needle clip",
       "default": 2,
-      "unit": "notch from the top",
+      "unit": "notch from the top, ½ with the washer under the clip",
       "ordered": true,
       "choices": [],
       "min": 1,
-      "max": 3.5,
+      "max": 5,
       "step": 0.5,
       "more_is": "richer",
       "more_means": "",
       "acts_at": "1/4 to 3/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 2.5,
+       "at": [
+        [
+         12.5,
+         0
+        ],
+        [
+         25,
+         1
+        ],
+        [
+         75,
+         1
+        ],
+        [
+         100,
+         0.2
+        ]
+       ],
+       "up_to": null
+      }
      },
      "air_screw": {
       "key": "air_screw",
@@ -1277,7 +1469,21 @@
       "more_is": "leaner",
       "more_means": "",
       "acts_at": "idle to 1/4 throttle",
-      "picture": null
+      "picture": null,
+      "influence": {
+       "points": 4,
+       "at": [
+        [
+         0,
+         1
+        ],
+        [
+         25,
+         0
+        ]
+       ],
+       "up_to": null
+      }
      }
     },
     "jetting": {
@@ -1295,7 +1501,13 @@
        "text": "Idle and pick-up get richer too: open the air screw a little, and check it before the main jet",
        "source": "dellorto"
       }
-     ]
+     ],
+     "curve": {
+      "source": "dellorto",
+      "preference_points": 3,
+      "band_points": 2.5,
+      "shown_points": 12
+     }
     },
     "gearbox": {
      "primary": [
@@ -1344,7 +1556,8 @@
       "more_is": "",
       "more_means": "",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      },
      "wheel_radius_m": {
       "key": "wheel_radius_m",
@@ -1359,7 +1572,8 @@
       "more_is": "",
       "more_means": "more speed at the same RPM",
       "acts_at": "",
-      "picture": null
+      "picture": null,
+      "influence": null
      }
     }
    }
@@ -1418,11 +1632,11 @@
    "Needle": "Aguja",
    "Needle clip": "Clip de la aguja",
    "Air screw": "Tornillo de aire",
-   "notch from the top": "muesca desde arriba",
+   "notch from the top, ½ with the washer under the clip": "muesca desde arriba, ½ con la arandela bajo el clip",
    "turns out": "vueltas abierto",
    "3/4 to full throttle": "de 3/4 a fondo",
    "idle to 1/4 throttle": "de ralentí a 1/4 de gas",
-   "1/8 to 1/2 throttle": "de 1/8 a 1/2 gas",
+   "idle to 1/2 throttle": "de ralentí a 1/2 gas",
    "1/4 to 3/4 throttle": "de 1/4 a 3/4 de gas",
    "Idle and pick-up get leaner too: close the air screw a little, and check it before the main jet": "La baja y la recuperación también se empobrecen: cierra un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
    "Idle and pick-up get richer too: open the air screw a little, and check it before the main jet": "La baja y la recuperación también se enriquecen: abre un poco el tornillo de aire y compruébalo antes que el chiclé de alta",
