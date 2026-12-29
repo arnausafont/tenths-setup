@@ -1,6 +1,6 @@
 {
  "app": "Tenths Setup",
- "version": "e0cd22c9",
+ "version": "8a65acf5",
  "setup": {
   "chassis": {
    "crg_kt2": {
@@ -581,7 +581,8 @@
         "tip": "",
         "note": ""
        }
-      ]
+      ],
+      "id": "understeer_entry"
      },
      {
       "name": "Oversteer on entry",
@@ -635,7 +636,8 @@
         "tip": "",
         "note": ""
        }
-      ]
+      ],
+      "id": "oversteer_entry"
      },
      {
       "name": "Understeer on exit",
@@ -665,7 +667,8 @@
         "tip": "",
         "note": ""
        }
-      ]
+      ],
+      "id": "understeer_exit"
      },
      {
       "name": "Oversteer on exit",
@@ -701,7 +704,8 @@
         "tip": "",
         "note": ""
        }
-      ]
+      ],
+      "id": "oversteer_exit"
      },
      {
       "name": "Rear hops in corners",
@@ -743,7 +747,8 @@
         "tip": "",
         "note": ""
        }
-      ]
+      ],
+      "id": "rear_hops"
      },
      {
       "name": "Low grip, slides on all four wheels",
@@ -761,7 +766,8 @@
         "tip": "Lower the hot tyre pressures by 0.07 bar",
         "note": ""
        }
-      ]
+      ],
+      "id": "low_grip"
      },
      {
       "name": "Too much grip, does not slide enough",
@@ -779,7 +785,8 @@
         "tip": "Raise the hot tyre pressures by 0.07 bar",
         "note": ""
        }
-      ]
+      ],
+      "id": "too_much_grip"
      },
      {
       "name": "Nervous on the straights",
@@ -797,7 +804,8 @@
         "tip": "",
         "note": "Only if the front track is much too narrow"
        }
-      ]
+      ],
+      "id": "nervous_straights"
      },
      {
       "name": "Different in left and right corners",
@@ -821,7 +829,8 @@
         "tip": "Check the frame for a bend or twist",
         "note": ""
        }
-      ]
+      ],
+      "id": "left_right"
      }
     ]
    }
@@ -1574,7 +1583,11 @@
       "acts_at": "",
       "picture": null,
       "influence": null
-     }
+     },
+     "straight_rpm": [
+      13700,
+      15000
+     ]
     }
    }
   },
